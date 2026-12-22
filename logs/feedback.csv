@@ -1,0 +1,12 @@
+time,version,text,status,topic,ms,feedback,note
+2026-12-22T18:06:59,v1,Pemandangan pura di Bali sangat indah dan suasananya tenang,ok,0,897.5,Sesuai,
+2026-12-22T18:17:28,v1,"Pantainya bersih, ombaknya bagus, cocok untuk anak",ok,1,70.3,Sesuai,
+2026-12-22T18:19:21,v1,Pantainya tidak begitu bersih tapi tiketnya cuma 10rb (kasus sulit),ok,0,28.5,Tidak sesuai,
+2026-12-22T19:57:30,v1,Pemandangan pura di Bali sangat indah dan suasananya tenang,ok,0,540.4,Sesuai,"Topik sudah sesuai karena ulasan tentang pura, tetapi kata ""bal"" seharusnya ""Bali""`"
+2026-12-22T20:02:55,v1,"Pantainya bersih, ombaknya bagus, cocok untuk anak",ok,1,21.4,Sesuai,"Sesuai karena masuk topik pantai, tetapi proporsi topik 2 hampir sama tinggi dan kata ""bal"" seharusnya ""Bali"""
+2026-12-22T20:13:28,v1,Pantainya tidak begitu bersih tapi tiketnya cuma 10rb,ok,0,27.9,Tidak sesuai,"Tidak sesuai, ulasan tentang kebersihan pantai dan harga tiket, tetapi masuk topik pura"
+2026-12-22T20:38:56,v2,"Pemandangan pura di Bali sangat indah dan suasananya tenang
+
+",ok,0,454.0,Sesuai,sesuai
+2026-12-22T20:46:09,v2,"Pantainya bersih, ombaknya bagus, cocok untuk anak",ok,2,41.6,Tidak sesuai,"tidak sesuai karena ini tentang Pantainya bersih, ombaknya bagus, cocok untuk anak"
+2026-12-22T20:53:35,v2,Pantainya tidak begitu bersih tapi tiketnya cuma 10rb,ok,2,28.3,Tidak sesuai,"tidak sesuai karena ini tentang Pantainya tidak begitu bersih, Sebagian sesuai, harga tiket tertangkap tetapi soal kebersihan pantai tidak"

@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "model": "lda",
+  "k": 3,
+  "seed": 42,
+  "rows_raw": 125,
+  "dev": 100,
+  "holdout": 25,
+  "vocab": 334,
+  "python": "3.13.5",
+  "sklearn": "1.7.2",
+  "gensim": "4.4.0"
+}

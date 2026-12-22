@@ -1,0 +1,4 @@
+data/
+__pycache__/
+reports/dokumen_*.csv
+.venv/
